@@ -3,8 +3,8 @@ INDEX ?= bbc
 DATA_DIR ?= ./bbc
 HOST ?= 0.0.0.0
 PORT ?= 8000
-QUESTION ?= How much did OpenAI purchase Windsurf assets for?
-# QUESTION ?= How much did Google purchase Windsurf assets for?
+QUESTION ?= How much did OpenAI purchase Windsurf for?
+# QUESTION ?= How much did Google purchase Windsurf for?
 
 .PHONY: ingest agent server query client env
 
