@@ -43,20 +43,11 @@ OR
 
 ## Participation Options
 
-There are 2 options available to participate in this workshop:
+There are 4 separate demos:
 
-## Option 1: The Easy Way to Participate (NOT AVAILABLE YET)
+- [demo/1_contradictory](./demos/1_contradictory/README.md)
+- [demo/2_mcp_whats_relevant](./demos/2_mcp_whats_relevant/README.md)
+- [demo/3_a2a_simple](./demos/3_a2a_simple/README.md)
+- [demo/4_a2a_financials](./demos/4_a2a_financials/README.md)
 
-If you are just looking to learn about RAG Agents, we will offer several [Google Colab Notebooks](https://colab.research.google.com/) where you can participate in the workshop without requiring any prerequisite software or configuration. You need a laptop and a browser.
-
-If you choose this option, click [COLAB_INSTRUCTIONS.md](TODO).
-
-## Option 2: A Full Production-like Experience (NOT AVAILABLE YET)
-
-If you opt for the full experience, you need a Linux/MacOS-based operating system. You should have already installed the software components in the pre-workshop instructions. 
-
-If you haven't set anything up yet and still want to choose this option, the link below will have all the software you need to install.
-
-If you choose this option, click [LAPTOP_INSTRUCTIONS.md](TODO).
-
-
+The instructions and purpose for each demo is contained within their respective folders.
