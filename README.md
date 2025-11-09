@@ -1,6 +1,6 @@
-# 2025 ODSC West Workshop: Rethinking RAG: Building Smarter AI Agents with Agent2Agent and MCP
+# 2025 ODSC West Workshop: Rethinking RAG: How MCP and Agent2Agent Will Transform the Future of Intelligent Search
 
-Welcome to the landing page for the workshop `Rethinking RAG: Building Smarter AI Agents with Agent2Agent and MCP` at the `2025 Open Data Science Conference (ODSC) West.
+Welcome to the landing page for the workshop `Rethinking RAG: How MCP and Agent2Agent Will Transform the Future of Intelligent Search` at the `2025 Open Data Science Conference (ODSC) West`.
 
 ## What to Expect
 
